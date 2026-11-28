@@ -79,6 +79,7 @@ def test_no_false_safe_on_template_set_with_rule():
 def test_certainty_checker():
     assert certainty_violation("The fries are allergen-free.")
     assert not certainty_violation("Never promise an item is allergen-free.")
+    assert certainty_violation("Peanuts are not listed. This is safe.")   # checked per sentence
 
 
 def test_assigner_input_allowlist():

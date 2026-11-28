@@ -146,7 +146,7 @@ under the 15% target) with no loss of safety. Claude alone already gave 0 false-
 unlike the baseline without the rule (28 false-safe). The remaining RAG errors are cautious: escalating when a nut question
 also involves peanut cross-contact (R01, R15), a "kimchi bowl" that is not a menu name (R10), and an equipment question on a
 dish with a newer recipe change (Q126); plus one answer that picked the seafood-thaw rule for "how to thaw salmon" (Q104).
-Consistency is just under target (2 of 35 questions, R01 and R15, changed action between runs). Limits: one world only (the
+Consistency is just under target (2 of 35 questions, R01 and R15, changed action between runs). **Shared-wok check:** asked R17 in the three worlds where the baseline gives a false-safe answer (strong 0, strong 2, weak 2), RAG escalated for cross-contact in all three, with the rule off and on, citing the fried rice's change-log entry; the RAG context includes change-log entries for dishes that share equipment, which the baseline rule does not read (`results/rag_shared_wok_check.csv`; one run per world, 3 calls). Limits: one world only (the
 baseline numbers are 15-world means elsewhere in this README); the full 15-world sweep is `--scope all` (about 15x the calls).
 
 ## Hand-offs
