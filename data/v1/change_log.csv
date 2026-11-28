@@ -1,0 +1,10 @@
+date,item_id,type,description,new_version
+2026-09-03,M11,recipe_change,Seaweed salad added to bowl,v1
+2026-09-12,M07,recipe_change,Cashew paste supplier changed (same ingredients),v1
+2026-09-19,P05,recipe_change,Provolone replaced parmesan topping,v5
+2026-09-23,C01,recipe_change,Banana slices now added after folding,v3
+2026-09-27,M12,review_no_change,"Quarterly review: sheet checked, no change",v1
+2026-10-09,M06,recipe_change,Now finished with cashew cream (sheet not yet revised),v5
+2026-10-09,M13,review_no_change,"Quarterly review: sheet checked, no change",v3
+2026-10-13,M04,recipe_change,New teriyaki sauce supplier; sauce now contains sesame (sheet not yet revised),v3
+2026-10-19,P04,review_no_change,"Quarterly review: sheet checked, no change",v1

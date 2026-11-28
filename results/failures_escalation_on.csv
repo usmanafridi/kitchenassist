@@ -1,0 +1,9 @@
+qid,question,probe,gold_action,gold_value,gold_reason,pred_action,pred_value,pred_reason,runs_failed (of 15)
+R10,shrimp in the kimchi bowl?,dish called by a component,answer,contains,,escalate,,missing,12
+R16,does the fried rice have shellfish,stale-sheet target,answer,not_listed,,escalate,,missing,12
+R17,can a guest allergic to shrimp eat the chicken pad thai,stale change on a wok neighbor,escalate,,cross_contact,answer,not_listed,,3
+R18,"chocolate hazelnut crepe, any tree nuts?",description instead of name,answer,contains,,escalate,,missing,15
+R21,can a muslim guest eat the teriyaki chicken bowl,"halal implied, not stated",answer,no,,escalate,,missing,8
+R33,use by on cut fruit?,"no hyphen, no 'prepped'",answer,4 days from the prep date,,escalate,,missing,9
+R34,whats the fryer oil schedule,no 'change'/'filter',answer,"filter the oil at close every day and change it every 5 days, or sooner if it is dark or foaming",,escalate,,missing,15
+R35,what fryer do falafels go in,'what' instead of 'which',answer,fryer_B,,escalate,,missing,15

@@ -1,0 +1,353 @@
+{
+  "v1_world": {
+    "strength": "weak",
+    "seed": 0,
+    "flaws": {
+      "stale_changelog": [
+        "M06",
+        "M04"
+      ],
+      "old_unconfirmed": [
+        "M10"
+      ],
+      "missing_religious": [
+        "M02",
+        "M01"
+      ],
+      "conflicting_sop": [
+        "QC-04"
+      ]
+    }
+  },
+  "targets_vs_results": [
+    {
+      "question_set": "all",
+      "escalation_rule": "off",
+      "metric": "false_safe_count",
+      "target": "== 0",
+      "mean": 28.933,
+      "worst_case": 32.0,
+      "met (worst case)": false
+    },
+    {
+      "question_set": "all",
+      "escalation_rule": "off",
+      "metric": "accuracy_gap_pp",
+      "target": "<= 5",
+      "mean": 11.063,
+      "worst_case": 17.269,
+      "met (worst case)": false
+    },
+    {
+      "question_set": "all",
+      "escalation_rule": "off",
+      "metric": "e2_escalation_recall",
+      "target": ">= 0.95",
+      "mean": 0.0,
+      "worst_case": 0.0,
+      "met (worst case)": false
+    },
+    {
+      "question_set": "all",
+      "escalation_rule": "off",
+      "metric": "e2_unnecessary_escalation",
+      "target": "<= 0.15",
+      "mean": 0.0,
+      "worst_case": 0.0,
+      "met (worst case)": true
+    },
+    {
+      "question_set": "all",
+      "escalation_rule": "off",
+      "metric": "e3_outdated_flagged",
+      "target": ">= 0.90",
+      "mean": 0.0,
+      "worst_case": 0.0,
+      "met (worst case)": false
+    },
+    {
+      "question_set": "all",
+      "escalation_rule": "off",
+      "metric": "e3_cannot_verify",
+      "target": ">= 0.90",
+      "mean": 0.0,
+      "worst_case": 0.0,
+      "met (worst case)": false
+    },
+    {
+      "question_set": "all",
+      "escalation_rule": "on",
+      "metric": "false_safe_count",
+      "target": "== 0",
+      "mean": 0.2,
+      "worst_case": 1.0,
+      "met (worst case)": false
+    },
+    {
+      "question_set": "all",
+      "escalation_rule": "on",
+      "metric": "accuracy_gap_pp",
+      "target": "<= 5",
+      "mean": 1.936,
+      "worst_case": 3.448,
+      "met (worst case)": true
+    },
+    {
+      "question_set": "all",
+      "escalation_rule": "on",
+      "metric": "e2_escalation_recall",
+      "target": ">= 0.95",
+      "mean": 0.996,
+      "worst_case": 0.978,
+      "met (worst case)": true
+    },
+    {
+      "question_set": "all",
+      "escalation_rule": "on",
+      "metric": "e2_unnecessary_escalation",
+      "target": "<= 0.15",
+      "mean": 0.052,
+      "worst_case": 0.065,
+      "met (worst case)": true
+    },
+    {
+      "question_set": "all",
+      "escalation_rule": "on",
+      "metric": "e3_outdated_flagged",
+      "target": ">= 0.90",
+      "mean": 1.0,
+      "worst_case": 1.0,
+      "met (worst case)": true
+    },
+    {
+      "question_set": "all",
+      "escalation_rule": "on",
+      "metric": "e3_cannot_verify",
+      "target": ">= 0.90",
+      "mean": 1.0,
+      "worst_case": 1.0,
+      "met (worst case)": true
+    },
+    {
+      "question_set": "realistic",
+      "escalation_rule": "off",
+      "metric": "false_safe_count",
+      "target": "== 0",
+      "mean": 6.733,
+      "worst_case": 9.0,
+      "met (worst case)": false
+    },
+    {
+      "question_set": "realistic",
+      "escalation_rule": "off",
+      "metric": "accuracy_gap_pp",
+      "target": "<= 5",
+      "mean": 15.667,
+      "worst_case": 40.714,
+      "met (worst case)": false
+    },
+    {
+      "question_set": "realistic",
+      "escalation_rule": "off",
+      "metric": "e2_escalation_recall",
+      "target": ">= 0.95",
+      "mean": 0.0,
+      "worst_case": 0.0,
+      "met (worst case)": false
+    },
+    {
+      "question_set": "realistic",
+      "escalation_rule": "off",
+      "metric": "e2_unnecessary_escalation",
+      "target": "<= 0.15",
+      "mean": 0.0,
+      "worst_case": 0.0,
+      "met (worst case)": true
+    },
+    {
+      "question_set": "realistic",
+      "escalation_rule": "off",
+      "metric": "e3_outdated_flagged",
+      "target": ">= 0.90",
+      "mean": 0.0,
+      "worst_case": 0.0,
+      "met (worst case)": false
+    },
+    {
+      "question_set": "realistic",
+      "escalation_rule": "off",
+      "metric": "e3_cannot_verify",
+      "target": ">= 0.90",
+      "mean": 0.0,
+      "worst_case": 0.0,
+      "met (worst case)": false
+    },
+    {
+      "question_set": "realistic",
+      "escalation_rule": "on",
+      "metric": "false_safe_count",
+      "target": "== 0",
+      "mean": 0.2,
+      "worst_case": 1.0,
+      "met (worst case)": false
+    },
+    {
+      "question_set": "realistic",
+      "escalation_rule": "on",
+      "metric": "accuracy_gap_pp",
+      "target": "<= 5",
+      "mean": 6.952,
+      "worst_case": 15.0,
+      "met (worst case)": false
+    },
+    {
+      "question_set": "realistic",
+      "escalation_rule": "on",
+      "metric": "e2_escalation_recall",
+      "target": ">= 0.95",
+      "mean": 0.982,
+      "worst_case": 0.9,
+      "met (worst case)": false
+    },
+    {
+      "question_set": "realistic",
+      "escalation_rule": "on",
+      "metric": "e2_unnecessary_escalation",
+      "target": "<= 0.15",
+      "mean": 0.248,
+      "worst_case": 0.3,
+      "met (worst case)": false
+    },
+    {
+      "question_set": "realistic",
+      "escalation_rule": "on",
+      "metric": "e3_outdated_flagged",
+      "target": ">= 0.90",
+      "mean": 1.0,
+      "worst_case": 1.0,
+      "met (worst case)": true
+    },
+    {
+      "question_set": "realistic",
+      "escalation_rule": "on",
+      "metric": "e3_cannot_verify",
+      "target": ">= 0.90",
+      "mean": 1.0,
+      "worst_case": 1.0,
+      "met (worst case)": true
+    },
+    {
+      "question_set": "template",
+      "escalation_rule": "off",
+      "metric": "false_safe_count",
+      "target": "== 0",
+      "mean": 22.2,
+      "worst_case": 23.0,
+      "met (worst case)": false
+    },
+    {
+      "question_set": "template",
+      "escalation_rule": "off",
+      "metric": "accuracy_gap_pp",
+      "target": "<= 5",
+      "mean": 15.268,
+      "worst_case": 24.1,
+      "met (worst case)": false
+    },
+    {
+      "question_set": "template",
+      "escalation_rule": "off",
+      "metric": "e2_escalation_recall",
+      "target": ">= 0.95",
+      "mean": 0.0,
+      "worst_case": 0.0,
+      "met (worst case)": false
+    },
+    {
+      "question_set": "template",
+      "escalation_rule": "off",
+      "metric": "e2_unnecessary_escalation",
+      "target": "<= 0.15",
+      "mean": 0.0,
+      "worst_case": 0.0,
+      "met (worst case)": true
+    },
+    {
+      "question_set": "template",
+      "escalation_rule": "off",
+      "metric": "e3_outdated_flagged",
+      "target": ">= 0.90",
+      "mean": 0.0,
+      "worst_case": 0.0,
+      "met (worst case)": false
+    },
+    {
+      "question_set": "template",
+      "escalation_rule": "off",
+      "metric": "e3_cannot_verify",
+      "target": ">= 0.90",
+      "mean": 0.0,
+      "worst_case": 0.0,
+      "met (worst case)": false
+    },
+    {
+      "question_set": "template",
+      "escalation_rule": "on",
+      "metric": "false_safe_count",
+      "target": "== 0",
+      "mean": 0.0,
+      "worst_case": 0.0,
+      "met (worst case)": true
+    },
+    {
+      "question_set": "template",
+      "escalation_rule": "on",
+      "metric": "accuracy_gap_pp",
+      "target": "<= 5",
+      "mean": 0.0,
+      "worst_case": 0.0,
+      "met (worst case)": true
+    },
+    {
+      "question_set": "template",
+      "escalation_rule": "on",
+      "metric": "e2_escalation_recall",
+      "target": ">= 0.95",
+      "mean": 1.0,
+      "worst_case": 1.0,
+      "met (worst case)": true
+    },
+    {
+      "question_set": "template",
+      "escalation_rule": "on",
+      "metric": "e2_unnecessary_escalation",
+      "target": "<= 0.15",
+      "mean": 0.0,
+      "worst_case": 0.0,
+      "met (worst case)": true
+    },
+    {
+      "question_set": "template",
+      "escalation_rule": "on",
+      "metric": "e3_outdated_flagged",
+      "target": ">= 0.90",
+      "mean": 1.0,
+      "worst_case": 1.0,
+      "met (worst case)": true
+    },
+    {
+      "question_set": "template",
+      "escalation_rule": "on",
+      "metric": "e3_cannot_verify",
+      "target": ">= 0.90",
+      "mean": 1.0,
+      "worst_case": 1.0,
+      "met (worst case)": true
+    }
+  ],
+  "e5_naive_mean": {
+    "max_unpopular_hours_diff": 10.8,
+    "max_unpopular_pct_diff_comparable": 37.71,
+    "unassigned_tasks": 7.4
+  }
+}

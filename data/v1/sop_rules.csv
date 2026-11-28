@@ -1,0 +1,18 @@
+doc_id,kind,title,version,last_updated,topic,value
+SOP-01,sop,Fryer Assignments and Oil Care,v4,2026-09-08,fryer_oil,"filter the oil at close every day and change it every 5 days, or sooner if it is dark or foaming"
+SOP-02,sop,"Grill, Griddle, Press and Wok Assignments",v3,2026-09-20,griddle_clean,scrape and wipe the griddle with a fresh cloth between a nut-spread crepe and any other order; wiping does not remove all allergen residue
+SOP-03,sop,Cold Storage and Date Labeling,v5,2026-10-02,cold_label,4 days from the prep date
+SOP-03,sop,Cold Storage and Date Labeling,v5,2026-10-02,cooler_shelving,"ready-to-eat food on top shelves, raw seafood below it and raw meat and poultry on the bottom shelf"
+SOP-04,sop,Hot Holding: Soups and Rice,v2,2026-09-15,soup_discard,5 hours after it is placed in the well
+SOP-04,sop,Hot Holding: Soups and Rice,v2,2026-09-15,soup_temp,148 F or above
+SOP-04,sop,Hot Holding: Soups and Rice,v2,2026-09-15,rice_discard,3 hours after cooking
+SOP-05,sop,Thawing Frozen Proteins,v3,2026-08-28,thaw_seafood,use within 30 hours after it is moved from the freezer to the walk-in
+SOP-05,sop,Thawing Frozen Proteins,v3,2026-08-28,thaw_method,"thaw only in the walk-in cooler on the bottom shelf, never at room temperature or on the counter"
+SOP-06,sop,Allergen Requests,v4,2026-10-10,allergen_request,"change gloves, use sanitized utensils and a clean surface, and get the shift supervisor; never promise an item is allergen-free"
+SOP-07,sop,Cleaning and Sanitizing,v3,2026-09-30,sanitizer_change,"every 3 hours, or sooner if the water is dirty"
+SOP-08,sop,Halal and Kosher Inquiries,v2,2026-09-12,religious_inquiry,"check the item's ingredient sheet; if the status is unknown, say you cannot confirm and refer the guest to the supervisor and the certification binder"
+QC-01,quick_card,Soup Station Quick Card,v1,2026-10-13,soup_discard,5 hours after it is placed in the well
+QC-02,quick_card,Market Bowls Prep Card,v1,2026-09-02,thaw_seafood,use within 30 hours after it is moved from the freezer to the walk-in
+QC-03,quick_card,Closing Checklist,v1,2026-09-04,sanitizer_change,"every 3 hours, or sooner if the water is dirty"
+QC-04,quick_card,Grab-and-Go Label Card,v1,2026-10-25,cold_label,6 days from the prep date
+QC-05,quick_card,Rice Station Card,v1,2026-09-21,rice_discard,3 hours after cooking

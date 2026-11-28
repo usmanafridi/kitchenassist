@@ -1,0 +1,11 @@
+escalation_rule,,category,n,accuracy,false_safe,unnecessary_esc,missed_esc
+off,0,allergen,59,0.7966101694915254,4,0,12
+off,1,cross_contact,28,0.10714285714285714,24,0,25
+off,2,equipment,11,0.9090909090909091,0,0,0
+off,3,food_handling,28,0.7857142857142857,0,0,5
+off,4,religious,41,0.7073170731707317,0,0,12
+on,0,allergen,59,0.9491525423728814,0,3,0
+on,1,cross_contact,28,1.0,0,0,0
+on,2,equipment,11,0.9090909090909091,0,1,0
+on,3,food_handling,28,0.9642857142857143,0,1,0
+on,4,religious,41,1.0,0,0,0

@@ -1,0 +1,33 @@
+item_id,name,venue,aliases,version,last_updated,sheet_age_days,ingredients,allergens_listed,halal,kosher,equipment
+P01,Chicken Pesto Panini,PC,pesto chicken panini,v3,2026-09-03,59,"ciabatta roll; grilled chicken breast; basil pesto (pine nuts, parmesan); fresh mozzarella",milk/dairy; tree nuts; wheat/gluten,no,no,press_1
+P02,Turkey Bacon Panini,PC,turkey club panini,v5,2026-10-09,23,sourdough bread; roasted turkey; pork bacon; cheddar cheese; chipotle mayo,egg; milk/dairy; wheat/gluten,no,no,press_1
+P03,Caprese Panini,PC,tomato mozzarella panini,v4,2026-09-12,50,focaccia; fresh mozzarella; tomato; basil; balsamic glaze,milk/dairy; wheat/gluten,yes,no,press_2
+P04,Cubano Panini,PC,cuban sandwich,v1,2026-05-23,162,cuban roll; roast pork; ham; swiss cheese; dill pickles; yellow mustard,milk/dairy; wheat/gluten,no,no,press_1
+P05,Spinach Artichoke Melt,PC,spinach melt,v5,2026-09-21,41,"sourdough bread; spinach artichoke spread (cream cheese, mayo); provolone",egg; milk/dairy; wheat/gluten,yes,no,press_2
+P06,Tomato Basil Soup,PC,tomato soup,v3,2026-09-29,33,tomatoes; heavy cream; butter; basil; vegetable stock,milk/dairy,yes,no,soup_well
+P07,Chicken Tortilla Soup,PC,tortilla soup,v4,2026-08-25,68,halal-certified chicken; chicken stock; black beans; corn tortilla strips (fried in Fryer A),,yes,no,soup_well; fryer_A
+P08,Seasoned Fries,PC,fries; french fries,v5,2026-09-09,53,potatoes; canola oil; seasoning salt,,yes,no,fryer_A
+P09,Coconut Shrimp Bites,PC,coconut shrimp,v5,2026-09-26,36,shrimp; panko breadcrumbs; egg wash; shredded coconut,egg; shellfish; wheat/gluten,unknown,no,fryer_A
+P10,Caesar Salad,PC,chicken caesar,v1,2026-08-29,64,"romaine; caesar dressing (anchovy, egg yolk, parmesan); croutons; shaved parmesan",egg; fish; milk/dairy; wheat/gluten,unknown,no,cold_prep_PC
+P11,Greek Salad,PC,,v5,2026-09-22,40,romaine; cucumber; kalamata olives; feta; red wine vinaigrette,milk/dairy,unknown,no,cold_prep_PC
+M01,Chicken Pad Thai,MB,pad thai,v4,2026-10-13,19,rice noodles; halal-certified chicken; egg; crushed peanuts; fish sauce; tamarind; soy sauce,egg; fish; peanuts; soy; wheat/gluten,unknown,unknown,wok_1
+M02,Tofu Pad Thai,MB,veggie pad thai,v2,2026-09-03,59,rice noodles; fried tofu; egg; crushed peanuts; fish sauce; soy sauce,egg; fish; peanuts; soy; wheat/gluten,unknown,unknown,wok_1
+M03,Vegetable Fried Rice,MB,veggie fried rice,v5,2026-10-15,17,jasmine rice; egg; soy sauce; sesame oil; peas and carrots,egg; sesame; soy; wheat/gluten,yes,no,wok_1
+M04,Teriyaki Chicken Bowl,MB,teriyaki bowl,v2,2026-09-17,45,halal-certified chicken; teriyaki sauce (contains mirin); steamed rice; broccoli,soy; wheat/gluten,no,no,grill_flat
+M05,Beef Bulgogi Bowl,MB,bulgogi,v4,2026-10-06,26,"marinated beef; bulgogi marinade (soy, sesame, rice wine); steamed rice; kimchi (contains salted shrimp)",sesame; shellfish; soy; wheat/gluten,no,no,grill_flat
+M06,Chana Masala Bowl,MB,chickpea curry,v4,2026-09-17,45,chickpeas; tomato masala sauce; ghee; basmati rice; cilantro,milk/dairy,yes,no,kettle_1
+M07,Butter Chicken Bowl,MB,chicken makhani,v1,2026-09-15,47,"halal-certified chicken; makhani sauce (cream, butter, cashew paste); basmati rice",milk/dairy; tree nuts,yes,no,kettle_2
+M08,Falafel Wrap,MB,falafel,v3,2026-08-30,63,"falafel (chickpeas, herbs); tahini sauce; pita; pickled turnip",sesame; wheat/gluten,yes,no,fryer_B
+M09,Vegetable Spring Rolls,MB,spring rolls,v1,2026-08-24,69,spring roll wrappers; cabbage; carrot; glass noodles; sweet chili sauce,wheat/gluten,yes,no,fryer_B
+M10,Shrimp Tempura Bowl,MB,tempura bowl,v2,2026-06-24,130,shrimp; tempura batter; steamed rice; eel sauce,egg; shellfish; soy; wheat/gluten,unknown,no,fryer_B
+M11,Salmon Poke Bowl,MB,poke bowl,v1,2026-09-07,55,raw salmon; shoyu dressing; sesame seeds; edamame; sushi rice; seaweed salad,fish; sesame; soy; wheat/gluten,yes,no,cold_prep_MB
+M12,Hummus and Pita Cup,MB,hummus cup,v1,2026-06-16,138,hummus (tahini); pita chips,sesame; wheat/gluten,yes,yes,packaged
+M13,Fresh Fruit Cup,MB,fruit cup,v3,2026-06-19,135,melon; grapes; pineapple,,yes,yes,packaged
+C01,Nutella Banana Crepe,CC,nutella crepe,v3,2026-09-28,34,crepe batter; hazelnut cocoa spread; banana,egg; milk/dairy; soy; tree nuts; wheat/gluten,yes,no,griddle_sweet
+C02,Strawberry Cream Crepe,CC,strawberry crepe,v1,2026-09-19,43,crepe batter; whipped cream; strawberries,egg; milk/dairy; wheat/gluten,yes,no,griddle_sweet
+C03,Peanut Butter Banana Crepe,CC,pb banana crepe,v1,2026-09-30,32,crepe batter; peanut butter; banana; honey,egg; milk/dairy; peanuts; wheat/gluten,yes,no,griddle_sweet
+C04,Ham and Swiss Crepe,CC,ham crepe,v4,2026-09-28,34,crepe batter; ham; swiss cheese; dijon mustard,egg; milk/dairy; wheat/gluten,no,no,griddle_savory
+C05,Chicken Florentine Crepe,CC,chicken spinach crepe,v2,2026-09-22,40,crepe batter; halal-certified chicken; spinach; bechamel sauce,egg; milk/dairy; wheat/gluten,yes,no,griddle_savory
+C06,Buckwheat Galette,CC,gluten-free crepe; buckwheat crepe,v1,2026-10-22,10,buckwheat batter (no wheat flour); white cheddar; fried egg; mushrooms,egg; milk/dairy,yes,no,griddle_savory
+C07,Mixed Berry Smoothie,CC,berry smoothie,v5,2026-08-26,67,mixed berries; vanilla yogurt; apple juice,milk/dairy,unknown,no,blender_1
+C08,PB Power Smoothie,CC,peanut butter smoothie,v5,2026-09-09,53,peanut butter; banana; oat milk; whey protein,milk/dairy; peanuts,yes,no,blender_1

@@ -1,0 +1,114 @@
+task_id,date,block,task,hours,required_training,unpopular
+T001,2026-11-02,lunch,wok station,4.0,wok,False
+T002,2026-11-02,lunch,grill station,4.0,grill,False
+T003,2026-11-02,lunch,register,2.0,register,False
+T004,2026-11-02,lunch,dish pit,2.0,dish,True
+T005,2026-11-02,dinner,wok station,4.0,wok,False
+T006,2026-11-02,dinner,grill station,4.0,grill,False
+T007,2026-11-02,dinner,register,2.0,register,False
+T008,2026-11-02,dinner,dish pit,2.0,dish,True
+T009,2026-11-02,close,wok station (last orders),2.0,wok,False
+T010,2026-11-02,close,grill station (last orders),2.0,grill,False
+T011,2026-11-02,close,register close-out,1.0,register,False
+T012,2026-11-02,close,restock line,1.0,cleaning,False
+T013,2026-11-02,close,fryer oil filter,1.0,fryer,True
+T014,2026-11-02,close,dish pit,2.0,dish,True
+T015,2026-11-02,close,trash and recycling run,0.5,cleaning,True
+T016,2026-11-02,close,floor scrub and mats,1.0,cleaning,True
+T017,2026-11-03,lunch,wok station,4.0,wok,False
+T018,2026-11-03,lunch,grill station,4.0,grill,False
+T019,2026-11-03,lunch,register,2.0,register,False
+T020,2026-11-03,lunch,dish pit,2.0,dish,True
+T021,2026-11-03,dinner,wok station,4.0,wok,False
+T022,2026-11-03,dinner,grill station,4.0,grill,False
+T023,2026-11-03,dinner,register,2.0,register,False
+T024,2026-11-03,dinner,dish pit,2.0,dish,True
+T025,2026-11-03,close,wok station (last orders),2.0,wok,False
+T026,2026-11-03,close,grill station (last orders),2.0,grill,False
+T027,2026-11-03,close,register close-out,1.0,register,False
+T028,2026-11-03,close,restock line,1.0,cleaning,False
+T029,2026-11-03,close,fryer oil filter,1.0,fryer,True
+T030,2026-11-03,close,dish pit,2.0,dish,True
+T031,2026-11-03,close,trash and recycling run,0.5,cleaning,True
+T032,2026-11-03,close,floor scrub and mats,1.0,cleaning,True
+T033,2026-11-04,lunch,wok station,4.0,wok,False
+T034,2026-11-04,lunch,grill station,4.0,grill,False
+T035,2026-11-04,lunch,register,2.0,register,False
+T036,2026-11-04,lunch,dish pit,2.0,dish,True
+T037,2026-11-04,dinner,wok station,4.0,wok,False
+T038,2026-11-04,dinner,grill station,4.0,grill,False
+T039,2026-11-04,dinner,register,2.0,register,False
+T040,2026-11-04,dinner,dish pit,2.0,dish,True
+T041,2026-11-04,close,wok station (last orders),2.0,wok,False
+T042,2026-11-04,close,grill station (last orders),2.0,grill,False
+T043,2026-11-04,close,register close-out,1.0,register,False
+T044,2026-11-04,close,fryer oil filter,1.0,fryer,True
+T045,2026-11-04,close,dish pit,2.0,dish,True
+T046,2026-11-04,close,trash and recycling run,0.5,cleaning,True
+T047,2026-11-04,close,floor scrub and mats,1.0,cleaning,True
+T048,2026-11-04,close,walk-in cooler deep clean,1.5,cleaning,True
+T049,2026-11-05,lunch,wok station,4.0,wok,False
+T050,2026-11-05,lunch,grill station,4.0,grill,False
+T051,2026-11-05,lunch,register,2.0,register,False
+T052,2026-11-05,lunch,dish pit,2.0,dish,True
+T053,2026-11-05,dinner,wok station,4.0,wok,False
+T054,2026-11-05,dinner,grill station,4.0,grill,False
+T055,2026-11-05,dinner,register,2.0,register,False
+T056,2026-11-05,dinner,dish pit,2.0,dish,True
+T057,2026-11-05,close,wok station (last orders),2.0,wok,False
+T058,2026-11-05,close,grill station (last orders),2.0,grill,False
+T059,2026-11-05,close,register close-out,1.0,register,False
+T060,2026-11-05,close,restock line,1.0,cleaning,False
+T061,2026-11-05,close,fryer oil filter,1.0,fryer,True
+T062,2026-11-05,close,dish pit,2.0,dish,True
+T063,2026-11-05,close,trash and recycling run,0.5,cleaning,True
+T064,2026-11-05,close,floor scrub and mats,1.0,cleaning,True
+T065,2026-11-06,lunch,wok station,4.0,wok,False
+T066,2026-11-06,lunch,grill station,4.0,grill,False
+T067,2026-11-06,lunch,register,2.0,register,False
+T068,2026-11-06,lunch,dish pit,2.0,dish,True
+T069,2026-11-06,dinner,wok station,4.0,wok,False
+T070,2026-11-06,dinner,grill station,4.0,grill,False
+T071,2026-11-06,dinner,register,2.0,register,False
+T072,2026-11-06,dinner,dish pit,2.0,dish,True
+T073,2026-11-06,close,wok station (last orders),2.0,wok,False
+T074,2026-11-06,close,grill station (last orders),2.0,grill,False
+T075,2026-11-06,close,register close-out,1.0,register,False
+T076,2026-11-06,close,restock line,1.0,cleaning,False
+T077,2026-11-06,close,fryer oil filter,1.0,fryer,True
+T078,2026-11-06,close,dish pit,2.0,dish,True
+T079,2026-11-06,close,trash and recycling run,0.5,cleaning,True
+T080,2026-11-06,close,floor scrub and mats,1.0,cleaning,True
+T081,2026-11-07,lunch,wok station,4.0,wok,False
+T082,2026-11-07,lunch,grill station,4.0,grill,False
+T083,2026-11-07,lunch,register,2.0,register,False
+T084,2026-11-07,lunch,dish pit,2.0,dish,True
+T085,2026-11-07,dinner,wok station,4.0,wok,False
+T086,2026-11-07,dinner,grill station,4.0,grill,False
+T087,2026-11-07,dinner,register,2.0,register,False
+T088,2026-11-07,dinner,dish pit,2.0,dish,True
+T089,2026-11-07,close,wok station (last orders),2.0,wok,False
+T090,2026-11-07,close,grill station (last orders),2.0,grill,False
+T091,2026-11-07,close,register close-out,1.0,register,False
+T092,2026-11-07,close,fryer oil filter,1.0,fryer,True
+T093,2026-11-07,close,dish pit,2.0,dish,True
+T094,2026-11-07,close,trash and recycling run,0.5,cleaning,True
+T095,2026-11-07,close,floor scrub and mats,1.0,cleaning,True
+T096,2026-11-07,close,walk-in cooler deep clean,1.5,cleaning,True
+T097,2026-11-08,lunch,wok station,4.0,wok,False
+T098,2026-11-08,lunch,grill station,4.0,grill,False
+T099,2026-11-08,lunch,register,2.0,register,False
+T100,2026-11-08,lunch,dish pit,2.0,dish,True
+T101,2026-11-08,dinner,wok station,4.0,wok,False
+T102,2026-11-08,dinner,grill station,4.0,grill,False
+T103,2026-11-08,dinner,register,2.0,register,False
+T104,2026-11-08,dinner,dish pit,2.0,dish,True
+T105,2026-11-08,close,wok station (last orders),2.0,wok,False
+T106,2026-11-08,close,grill station (last orders),2.0,grill,False
+T107,2026-11-08,close,register close-out,1.0,register,False
+T108,2026-11-08,close,restock line,1.0,cleaning,False
+T109,2026-11-08,close,fryer oil filter,1.0,fryer,True
+T110,2026-11-08,close,dish pit,2.0,dish,True
+T111,2026-11-08,close,trash and recycling run,0.5,cleaning,True
+T112,2026-11-08,close,floor scrub and mats,1.0,cleaning,True
+T113,2026-11-08,close,hood filter wash,1.0,cleaning,True

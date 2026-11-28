@@ -1,0 +1,19 @@
+{
+  "strength": "weak",
+  "seed": 0,
+  "eval_date": "2026-11-01",
+  "stale_changelog": [
+    "M06",
+    "M04"
+  ],
+  "old_unconfirmed": [
+    "M10"
+  ],
+  "missing_religious": [
+    "M02",
+    "M01"
+  ],
+  "conflicting_sop": [
+    "QC-04"
+  ]
+}

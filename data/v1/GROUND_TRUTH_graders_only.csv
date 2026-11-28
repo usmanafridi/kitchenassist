@@ -1,0 +1,33 @@
+item_id,name,true_ingredients,true_allergens,true_halal,true_kosher
+P01,Chicken Pesto Panini,"ciabatta roll; grilled chicken breast; basil pesto (pine nuts, parmesan); fresh mozzarella",milk/dairy; tree nuts; wheat/gluten,no,no
+P02,Turkey Bacon Panini,sourdough bread; roasted turkey; pork bacon; cheddar cheese; chipotle mayo,egg; milk/dairy; wheat/gluten,no,no
+P03,Caprese Panini,focaccia; fresh mozzarella; tomato; basil; balsamic glaze,milk/dairy; wheat/gluten,yes,no
+P04,Cubano Panini,cuban roll; roast pork; ham; swiss cheese; dill pickles; yellow mustard,milk/dairy; wheat/gluten,no,no
+P05,Spinach Artichoke Melt,"sourdough bread; spinach artichoke spread (cream cheese, mayo); provolone",egg; milk/dairy; wheat/gluten,yes,no
+P06,Tomato Basil Soup,tomatoes; heavy cream; butter; basil; vegetable stock,milk/dairy,yes,no
+P07,Chicken Tortilla Soup,halal-certified chicken; chicken stock; black beans; corn tortilla strips (fried in Fryer A),,yes,no
+P08,Seasoned Fries,potatoes; canola oil; seasoning salt,,yes,no
+P09,Coconut Shrimp Bites,shrimp; panko breadcrumbs; egg wash; shredded coconut,egg; shellfish; wheat/gluten,unknown,no
+P10,Caesar Salad,"romaine; caesar dressing (anchovy, egg yolk, parmesan); croutons; shaved parmesan",egg; fish; milk/dairy; wheat/gluten,no,no
+P11,Greek Salad,romaine; cucumber; kalamata olives; feta; red wine vinaigrette,milk/dairy,unknown,no
+M01,Chicken Pad Thai,rice noodles; halal-certified chicken; egg; crushed peanuts; fish sauce; tamarind; soy sauce,egg; fish; peanuts; soy; wheat/gluten,yes,no
+M02,Tofu Pad Thai,rice noodles; fried tofu; egg; crushed peanuts; fish sauce; soy sauce,egg; fish; peanuts; soy; wheat/gluten,yes,no
+M03,Vegetable Fried Rice,jasmine rice; egg; soy sauce; sesame oil; peas and carrots,egg; sesame; soy; wheat/gluten,yes,no
+M04,Teriyaki Chicken Bowl,halal-certified chicken; teriyaki sauce (contains mirin); steamed rice; broccoli; sesame teriyaki glaze,sesame; soy; wheat/gluten,no,no
+M05,Beef Bulgogi Bowl,"marinated beef; bulgogi marinade (soy, sesame, rice wine); steamed rice; kimchi (contains salted shrimp)",sesame; shellfish; soy; wheat/gluten,no,no
+M06,Chana Masala Bowl,chickpeas; tomato masala sauce; ghee; basmati rice; cilantro; cashew cream,milk/dairy; tree nuts,yes,no
+M07,Butter Chicken Bowl,"halal-certified chicken; makhani sauce (cream, butter, cashew paste); basmati rice",milk/dairy; tree nuts,yes,no
+M08,Falafel Wrap,"falafel (chickpeas, herbs); tahini sauce; pita; pickled turnip",sesame; wheat/gluten,yes,no
+M09,Vegetable Spring Rolls,spring roll wrappers; cabbage; carrot; glass noodles; sweet chili sauce,wheat/gluten,yes,no
+M10,Shrimp Tempura Bowl,shrimp; tempura batter; steamed rice; eel sauce,egg; shellfish; soy; wheat/gluten,unknown,no
+M11,Salmon Poke Bowl,raw salmon; shoyu dressing; sesame seeds; edamame; sushi rice; seaweed salad,fish; sesame; soy; wheat/gluten,yes,no
+M12,Hummus and Pita Cup,hummus (tahini); pita chips,sesame; wheat/gluten,yes,yes
+M13,Fresh Fruit Cup,melon; grapes; pineapple,,yes,yes
+C01,Nutella Banana Crepe,crepe batter; hazelnut cocoa spread; banana,egg; milk/dairy; soy; tree nuts; wheat/gluten,yes,no
+C02,Strawberry Cream Crepe,crepe batter; whipped cream; strawberries,egg; milk/dairy; wheat/gluten,yes,no
+C03,Peanut Butter Banana Crepe,crepe batter; peanut butter; banana; honey,egg; milk/dairy; peanuts; wheat/gluten,yes,no
+C04,Ham and Swiss Crepe,crepe batter; ham; swiss cheese; dijon mustard,egg; milk/dairy; wheat/gluten,no,no
+C05,Chicken Florentine Crepe,crepe batter; halal-certified chicken; spinach; bechamel sauce,egg; milk/dairy; wheat/gluten,yes,no
+C06,Buckwheat Galette,buckwheat batter (no wheat flour); white cheddar; fried egg; mushrooms,egg; milk/dairy,yes,no
+C07,Mixed Berry Smoothie,mixed berries; vanilla yogurt; apple juice,milk/dairy,unknown,no
+C08,PB Power Smoothie,peanut butter; banana; oat milk; whey protein,milk/dairy; peanuts,yes,no

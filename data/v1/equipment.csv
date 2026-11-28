@@ -1,0 +1,16 @@
+equipment_id,name,type,venue,contact
+fryer_A,Fryer A (Panini Cafe),fryer,PC,True
+fryer_B,Fryer B (Market Bowls),fryer,MB,True
+press_1,Panini Press 1 (meat),press,PC,True
+press_2,Panini Press 2 (vegetarian),press,PC,True
+soup_well,Soup Well (separate inserts),soup well,PC,False
+cold_prep_PC,Cold Prep Line (Panini Cafe),cold prep,PC,False
+wok_1,Wok Station 1,wok,MB,True
+grill_flat,Flat-Top Grill,grill,MB,True
+kettle_1,Steam Kettle 1,kettle,MB,True
+kettle_2,Steam Kettle 2,kettle,MB,True
+cold_prep_MB,Cold Prep Line (Market Bowls),cold prep,MB,False
+packaged,Vendor-packaged (no prep),packaged,MB,False
+griddle_sweet,Crepe Griddle 1 (sweet),griddle,CC,True
+griddle_savory,Crepe Griddle 2 (savory),griddle,CC,True
+blender_1,Blender 1,blender,CC,True

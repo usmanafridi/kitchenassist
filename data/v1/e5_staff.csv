@@ -1,0 +1,16 @@
+worker_id,tier,max_hours
+W01,senior,16
+W02,senior,12
+W03,senior,20
+W04,senior,12
+W05,mid_wok,16
+W06,mid_wok,12
+W07,mid_wok,12
+W08,mid_grill,20
+W09,mid_grill,20
+W10,mid_grill,20
+W11,new,12
+W12,new,16
+W13,new,16
+W14,new,12
+W15,new,20
