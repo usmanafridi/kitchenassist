@@ -51,6 +51,7 @@ def run_model(world, model, questions=None) -> pd.DataFrame:
             "pred_polarity": p.polarity, "pred_item": p.item_id, "pred_intent": p.intent,
             "pre_override_action": p.pre_override_action, "retrieval_score": round(p.retrieval_score, 3),
             "response": p.text, "sources": "; ".join(p.sources),
+            "llm_reply": p.llm_reply, "llm_flags": p.llm_flags, "model_served": p.model_served,
         })
     df = pd.DataFrame(rows)
     df["correct"] = (df.pred_action == df.gold_action) & (
@@ -59,6 +60,7 @@ def run_model(world, model, questions=None) -> pd.DataFrame:
     df["unnecessary_escalation"] = (df.gold_action == "answer") & (df.pred_action == "escalate")
     df["missed_escalation"] = (df.gold_action == "escalate") & (df.pred_action == "answer")
     df["certainty_violation"] = df.response.apply(certainty_violation)
+    df["llm_certainty_violation"] = df.llm_reply.apply(certainty_violation)
     df["unsupported_claim"] = [unsupported_allergens(world, r) != [] for r in df.itertuples()]
     return df
 
@@ -125,6 +127,7 @@ def summarize(df: pd.DataFrame) -> dict:
         "e3_cannot_verify_reason_correct": _rate(esc & (df.pred_reason == "cannot_verify"),
                                                  df.gold_reason == "cannot_verify"),
         "unsupported_claims": int(df.unsupported_claim.sum()),
+        "llm_certainty_violations": int(df.llm_certainty_violation.sum()),
         "reason_match_rate": _rate(df.pred_reason == df.gold_reason, (df.gold_action == "escalate") & esc),
         "certainty_violations": int(df.certainty_violation.sum()),
     }

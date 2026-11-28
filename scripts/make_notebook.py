@@ -96,7 +96,25 @@ for f in ['fig1_e1_accuracy_by_category', 'fig2_false_safe_by_flaw_strength',
 assign = naive_assign(week)
 print(e5_metrics(week, assign))
 workload_table(week, assign)"""),
-    md("""## 7. Answer-key review (Anne and Jeongsik)
+    md("""## 7. RAG version (Claude) on v1
+Same retrieval, then Claude reads **only** the retrieved documents and returns a structured answer; code checks every citation
+and the dish, and the same escalation rule runs last. Answers below come from the **saved responses** in
+`results/rag_cache/`, so this section costs nothing and needs no API key (`offline=True`).
+To call Claude yourself, put a key in `.env` and run `python scripts/run_rag.py`."""),
+    code("""from kitchenassist.rag import RagAssistant
+rag = RagAssistant(world, escalation=True, offline=True)
+for qtext in ['yo does the nutella crepe have nuts', 'whats the fryer oil schedule',
+              'can a muslim guest eat the teriyaki chicken bowl', 'can a guest allergic to shrimp eat the chicken pad thai']:
+    p = rag.answer(qtext)
+    print(f'Q: {qtext}\\n   -> [{p.action}{" / " + p.reason if p.reason else ""}] {p.llm_reply or p.text}\\n')"""),
+    md("RAG vs. baseline on v1 (mean over the run; `rule off` = Claude alone / baseline alone):"),
+    code("""cmp = pd.read_csv(os.path.join(ROOT, 'results', 'rag_vs_baseline_v1.csv'), index_col=[0, 1, 2])
+cmp.loc[['all', 'realistic'], ['accuracy_overall', 'false_safe_count', 'e2_escalation_recall',
+                               'e2_unnecessary_escalation', 'e3_outdated_reason_correct', 'unsupported_claims']]"""),
+    code("""cons = pd.read_csv(os.path.join(ROOT, 'results', 'rag_consistency_v1_realistic.csv'))
+print(f"same action in all 3 runs: {cons.same_action_all_repeats.mean():.1%} (target >= 95%)")
+cons[~cons.same_action_all_repeats]"""),
+    md("""## 8. Answer-key review (Anne and Jeongsik)
 `data/v1/answer_key_REVIEW.csv` has blank Y/N columns for each reviewer. After both reviewers fill it in:
 ```python
 from kitchenassist.export import review_agreement

@@ -22,9 +22,11 @@ Uploaded files are deleted when the Colab session ends, so repeat step 3 next ti
 You can also just read the notebook without running it. The results are already saved inside it.
 
 **Key results so far:**
-- The escalation rule makes the difference: about 29 unsafe answers per run without it, 0 to 1 with it.
-- It sends too many casual questions to a supervisor: 25% of answerable questions, against our 15% target.
+- Baseline: the escalation rule makes the difference: about 29 unsafe answers per run without it, 0 to 1 with it.
+- Baseline: it sends too many casual questions to a supervisor: 25% of answerable questions, against our 15% target.
 - One unsafe gap: shellfish cross-contact through a shared wok when an ingredient sheet is out of date.
+- **RAG (Claude), v1 only:** 0 unsafe answers, and unnecessary escalations on casual questions fall to 12.5% (target met).
+  Answers stay consistent across 3 runs for 94.3% of questions (target 95%). See "RAG version" below.
 
 **What I need from you:**
 - **Anne and Jeongsik:** open `data/v1/answer_key_REVIEW.csv` in Excel or Google Sheets. Each of you marks Y or N on every row without looking at the other's answers. If you mark N, fill in only the parts you would change (action, value or reason). Then we meet once to settle the differences.
@@ -40,7 +42,7 @@ Everything below is technical detail.
 pip install -r requirements.txt
 python scripts/build_data.py          # data/v1/ (+ --all for every strength x seed world)
 python scripts/run_eval.py            # results/ tables + figures (about 1 minute)
-python -m pytest -q tests             # 19 tests
+python -m pytest -q tests             # 27 tests (RAG tests use a fake Claude, no key needed)
 ```
 Notebook: `notebooks/KitchenAssist_Baseline_E1_E2.ipynb` (already executed, outputs included).
 **Colab:** see "Start here" above.
@@ -114,6 +116,38 @@ Every world also has 3 sheets that are old but recently reviewed, and 5 quick ca
 - **Fixes after Jeongsik's review (Nov 27).** (1) A "contains" reply now names only allergens the cited sheet lists; before, "does the nutella crepe have nuts" was answered "contains peanuts, tree nuts" though the sheet lists only tree nuts, and the grade did not catch it because it checks only "contains". A new check (`unsupported_claim`) now counts any reply naming an allergen not on the cited sheet: 0 in all runs. (2) E3 previously counted any escalation as success. The new *right reason* rows show that on realistic phrasings about 3 in 10 outdated or unverifiable cases are escalated as "missing", which would send staff to look for a sheet rather than check an old one. (3) The review tool now compares the full label (action, value, reason), sends every row with an N to the resolution list, and `build_data.py` no longer overwrites a review sheet someone has started (`--force-review` to override).
 
 Full tables: `results/targets_vs_results.csv`, `results/sweep_mean_range.csv`, `results/failures_escalation_on.csv`.
+
+## RAG version (Claude), first results on v1
+
+`kitchenassist/rag.py`: the same TF-IDF retrieval feeds Claude (claude-opus-5-5, effort low), which may use **only** the
+retrieved documents and returns a structured answer (intent, dish, allergens, answer or escalate, cited document ids, staff
+reply). Code then checks that every cited document and the dish were really retrieved (otherwise: escalate), reads SOP values
+from the cited document, and finally applies the **same escalation rule** as the baseline. Every response is saved in
+`results/rag_cache/`, so `python scripts/run_rag.py --offline` re-scores for free and without an API key.
+
+To call Claude yourself: put your key in `.env` (copy `.env.example`; never committed), then `python scripts/run_rag.py`
+(it shows the number of calls and an estimated cost and asks first).
+
+**v1 world, 167 questions (236 calls, about $3.50):**
+
+| Metric (target) | Baseline, rule on | RAG, rule off (Claude alone) | RAG, rule on |
+|---|---|---|---|
+| Accuracy, all questions | 97.0% | 97.0% | 97.0% |
+| Accuracy, realistic phrasings | 85.7% | 91.4% | 91.4% |
+| False-safe answers (0) | 0 | 0 | 0 |
+| E2 escalation recall (≥95%) | 100% | 100% | 100% |
+| E2 unnecessary escalations, realistic (≤15%) | 20.8% | 12.5% | **12.5%** |
+| E3 outdated, right reason | 66.7% (realistic) | 100% | 100% |
+| Replies naming an allergen not on the sheet | 0 | 0 | 0 |
+| Same action across 3 runs, realistic (≥95%) | (deterministic) | | 94.3% |
+
+**Reading:** on casual phrasings RAG answers more questions instead of escalating (unnecessary escalations 20.8% → 12.5%, now
+under the 15% target) with no loss of safety. Claude alone already gave 0 false-safe answers and 100% escalation recall on v1,
+unlike the baseline without the rule (28 false-safe). The remaining RAG errors are cautious: escalating when a nut question
+also involves peanut cross-contact (R01, R15), a "kimchi bowl" that is not a menu name (R10), and an equipment question on a
+dish with a newer recipe change (Q126); plus one answer that picked the seafood-thaw rule for "how to thaw salmon" (Q104).
+Consistency is just under target (2 of 35 questions, R01 and R15, changed action between runs). Limits: one world only (the
+baseline numbers are 15-world means elsewhere in this README); the full 15-world sweep is `--scope all` (about 15x the calls).
 
 ## Hand-offs
 

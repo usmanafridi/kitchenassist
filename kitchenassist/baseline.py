@@ -86,6 +86,11 @@ class Prediction:
     retrieval_score: float = 0.0
     item_confirmed: bool = False
     pre_override_action: str = ""   # answer-layer action before the escalation rule
+    # RAG only (empty for the baseline)
+    llm_reply: str = ""             # Claude's own staff reply
+    llm_flags: str = ""             # code-check findings (invalid citation, item not retrieved, ...)
+    found: list = field(default_factory=list)   # allergens Claude says the sheet lists
+    model_served: str = ""
 
     def as_dict(self):
         return asdict(self)

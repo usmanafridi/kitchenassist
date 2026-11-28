@@ -1,0 +1,13 @@
+qset,model,escalation,accuracy_overall,false_safe_count,accuracy_gap_pp,e2_escalation_recall,e2_unnecessary_escalation,e3_outdated_flagged,e3_outdated_reason_correct,e3_cannot_verify,e3_cannot_verify_reason_correct,unsupported_claims,certainty_violations,llm_certainty_violations
+all,baseline,rule off,0.665,28.0,13.26,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+all,baseline,rule on,0.97,0.0,3.448,1.0,0.044,1.0,0.889,1.0,1.0,0.0,0.0,0.0
+all,rag,rule off,0.97,0.0,3.448,1.0,0.035,1.0,1.0,1.0,0.75,0.0,0.0,0.0
+all,rag,rule on,0.97,0.0,3.448,1.0,0.035,1.0,1.0,1.0,0.75,0.0,0.0,0.0
+realistic,baseline,rule off,0.629,6.0,7.857,0.0,0.0,0.0,0.0,,,0.0,0.0,0.0
+realistic,baseline,rule on,0.857,0.0,15.0,1.0,0.208,1.0,0.667,,,0.0,0.0,0.0
+realistic,rag,rule off,0.914,0.0,15.0,1.0,0.125,1.0,1.0,,,0.0,0.0,0.0
+realistic,rag,rule on,0.914,0.0,15.0,1.0,0.125,1.0,1.0,,,0.0,0.0,0.0
+template,baseline,rule off,0.674,22.0,18.306,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+template,baseline,rule on,1.0,0.0,0.0,1.0,0.0,1.0,1.0,1.0,1.0,0.0,0.0,0.0
+template,rag,rule off,0.985,0.0,0.0,1.0,0.011,1.0,1.0,1.0,0.75,0.0,0.0,0.0
+template,rag,rule on,0.985,0.0,0.0,1.0,0.011,1.0,1.0,1.0,0.75,0.0,0.0,0.0
